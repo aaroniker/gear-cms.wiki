@@ -4,6 +4,9 @@
 #### Beschreibung
 Mit der _theme_ Klasse kann man _CSS_ & _JS_ Dateien hinzufügen.
 
+* [Beispiel](#beispiel)
+* [Methoden](#methoden)
+
 ## Beispiel
 JS Dateien werden standardmäßig (lässt sich über einen Parameter anpassen) erst vorm schließenden `</body>` Tag geladen, CSS Dateien im `<head>`.
 ```php
