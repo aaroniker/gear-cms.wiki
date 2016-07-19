@@ -32,7 +32,7 @@ include(dir::admin('index.php'));
 
 ## Methoden
 
-Auflistung der verschiedenen Verzeichnissen.
+Auflistung der verschiedenen Verzeichnisse.
 
 #### Hauptverzeichnis (/)
 ```php
