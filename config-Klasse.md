@@ -37,7 +37,7 @@ Wert hinzufügen
 /*
     $name = Name vom Wert
     $value = Der eigentliche Wert
-    $toSave = true/false - Soll in config.json geschrieben werden (config::save()) - Default: false
+    $toSave = (optional) true/false - Soll in config.json geschrieben werden (config::save()) - Default: false
 */
 config::add($name, $value, $toSave);
 ```
@@ -46,7 +46,7 @@ Wert auslesen
 ```php
 /*
     $name = Name vom Wert
-    $default = Ausgabe wenn Wert nicht gefunden - Default: null
+    $default = (optional) Ausgabe wenn Wert nicht gefunden - Default: null
 */
 config::get($name, $default);
 ```
