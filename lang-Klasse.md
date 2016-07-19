@@ -22,7 +22,7 @@ lang::setLang(config::get('lang'));
 ```
 Werte auslesen (hier die Übersetzung von _user_)
 ```php
-echo lang::get('user');
+lang::get('user');
 ```
 
 Eine weitere _.json_ Datei mit Übersetzungen laden (Pfad mit der [dir](https://github.com/aaroniker/gear/wiki/dir-Klasse) Klasse)
