@@ -32,7 +32,7 @@ CSS Datei hinzufügen
 ```php
 /*
     $css_file = Pfad zur Datei
-    $local = true/false - Default: false
+    $local = (optional) true/false - Default: false
 */
 theme::addCSS($css_file, $local);
 ```
@@ -41,8 +41,8 @@ JS Datei hinzufügen
 ```php
 /*
     $js_file = Pfad zur Datei
-    $local = true/false - Default: false
-    $type = head/footer - Default: 'footer'
+    $local = (optional) true/false - Default: false
+    $type = (optional) head/footer - Default: 'footer'
 */
 theme::addJS($js_file, $local, $type);
 ```
@@ -50,7 +50,7 @@ theme::addJS($js_file, $local, $type);
 Alle JS Dateien bekommen (HTML Ausgabe)
 ```php
 /*
-    $type = head/footer - Default: 'footer'
+    $type = (optional) head/footer - Default: 'footer'
 */
 theme::getJS($type);
 ```
