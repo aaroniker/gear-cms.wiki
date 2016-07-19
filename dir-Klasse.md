@@ -38,94 +38,152 @@ include(dir::admin('index.php'));
 
 #### Hauptverzeichnis (/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::base($file);
 ```
 
 #### Gear (/gear/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::gear($file);
 ```
 
 #### Plugins (/gear/plugins/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::plugins($file);
 ```
 Ein einzelnes Plugin als Parameter (/gear/plugins/Plugin-Name/):
 ```php
-dir::plugins($file, 'Plugin-Name');
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+    $plugin = (optional) Name vom Plugin - Default: false
+*/
+dir::plugins($file, $plugin);
 ```
 
 #### Classes (/gear/classes/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::classes($file);
 ```
 
 #### Vendor (/gear/vendor/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::vendor($file);
 ```
 
 #### Functions (/gear/functions/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::functions($file);
 ```
 
 #### Language (/gear/language/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::language($file);
 ```
 
 #### Admin (/admin/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::admin($file);
 ```
 
 #### Assets (/admin/assets/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::assets($file);
 ```
 
 #### LESS (/admin/assets/less/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::less($file);
 ```
 
 #### CSS (/admin/assets/css/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::css($file);
 ```
 
 #### Components (/admin/components/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::components($file);
 ```
 
 #### Model (/admin/model/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::model($file);
 ```
 
 #### View (/admin/view/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::view($file);
 ```
 
 #### Controller (/admin/controller/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::controller($file);
 ```
 
 #### Tmp (/tmp/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::tmp($file);
 ```
 
 #### Cache (/tmp/cache/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::cache($file);
 ```
 
 #### Storage (/storage/)
 ```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
 dir::storage($file);
 ```
