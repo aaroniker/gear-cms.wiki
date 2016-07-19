@@ -2,7 +2,7 @@
 `gear/classes/config.php`
 
 #### Beschreibung
-Mit der _config_ Klasse kann man Werte zur Config temporär hinzufügen/auslesen oder diese permanent in die config.json (`gear/config.json`) schreiben und natürlich wieder auslesen.
+Mit der _config_ Klasse kann man Werte zur Config temporär hinzufügen/auslesen oder diese permanent in die _config.json_ (`gear/config.json`) schreiben und natürlich wieder auslesen.
 
 #### Beispiel
 ```php
@@ -21,7 +21,7 @@ config::save();
 
 ## Methoden
 
-Überprüfen ob Wert vorhanden (true/false als Rückgabe)
+Überprüfen ob Wert vorhanden (_true/false_ als Rückgabe)
 ```php
 /*
     $name = Name vom Wert
@@ -48,7 +48,7 @@ Wert auslesen
 config::get($name, $default);
 ```
 
-Werte speichern (alle mit $toSave = true werden in die `config.json` geschrieben - Rückgabe: true/false)
+Werte speichern (alle mit _$toSave = true_ werden in die `config.json` geschrieben - Rückgabe: _true/false_)
 ```php
 config::save();
 ```
