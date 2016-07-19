@@ -20,9 +20,9 @@ Sprache aus der config.json setzen (mit der [config](https://github.com/aaronike
 ```php
 lang::setLang(config::get('lang'));
 ```
-Werte auslesen (hier die Übersetzung von _user_)
+Werte ausgeben (hier die Übersetzung von _user_)
 ```php
-lang::get('user');
+echo lang::get('user');
 ```
 
 Eine weitere _.json_ Datei mit Übersetzungen laden (Pfad mit der [dir](https://github.com/aaroniker/gear/wiki/dir-Klasse) Klasse)
