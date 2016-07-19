@@ -2,7 +2,7 @@
 `gear/classes/dir.php`
 
 #### Beschreibung
-Mit der dir Klasse kann man ganz leicht Dateien / Pfade aufrufen (include z.B.).
+Mit der _dir_ Klasse kann man ganz leicht Dateien / Pfade aufrufen (_include_ z.B.).
 
 Methode | Pfad
 --- | --- 
@@ -31,8 +31,6 @@ include(dir::admin('index.php'));
 ```
 
 ## Methoden
-
-Auflistung der verschiedenen Verzeichnisse.
 
 #### Hauptverzeichnis (/)
 ```php
