@@ -4,7 +4,10 @@
 #### Beschreibung
 Mit der _config_ Klasse kann man Werte zur Config temporär hinzufügen/auslesen oder diese permanent in die _config.json_ (`gear/config.json`) schreiben und natürlich wieder auslesen.
 
-#### Beispiel
+* [Beispiel](#beispiel)
+* [Methoden](#methoden)
+
+## Beispiel
 ```php
 // Überprüfen ob Wert vorhanden
 config::has('version');
