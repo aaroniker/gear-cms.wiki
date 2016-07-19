@@ -5,7 +5,7 @@
 Mit der _theme_ Klasse kann man _CSS_ & _JS_ Dateien hinzufügen.
 
 #### Beispiel
-JS Dateien werden standardmäßig erst vorm schließenden `</body>` Tag geladen, CSS Dateien im `<head>`.
+JS Dateien werden standardmäßig (lässt sich über einen Parameter anpassen) erst vorm schließenden `</body>` Tag geladen, CSS Dateien im `<head>`.
 ```php
 // CSS
 theme::addCSS('https://cdn.jsdelivr.net/framy/latest/css/framy.min.css');
