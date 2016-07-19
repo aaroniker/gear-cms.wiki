@@ -7,6 +7,7 @@ Mit der _dir_ Klasse kann man ganz leicht Dateien / Pfade aufrufen (_include_ z.
 * [Beispiel](#beispiel)
 * [Methoden](#methoden)
 
+#### Tabellarische Übersicht
 Methode | Pfad
 --- | --- 
 dir::base() | /
