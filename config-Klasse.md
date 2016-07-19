@@ -1,0 +1,54 @@
+#### Datei
+`gear/classes/config.php`
+
+#### Beschreibung
+Mit der _config_ Klasse kann man Werte zur Config temporär hinzufügen/auslesen oder diese permanent in die config.json (`gear/config.json`) schreiben und natürlich wieder auslesen.
+
+#### Beispiel
+```php
+// Überprüfen ob Wert vorhanden
+config::has('version');
+
+// Wert hinzufügen
+config::add('version', '0.1');
+
+// Wert auslesen
+echo config::get('version');
+
+// Werte mit $toSave = true in config.json schreiben
+config::save();
+```
+
+## Methoden
+
+Überprüfen ob Wert vorhanden (true/false als Rückgabe)
+```php
+/*
+    $name = Name vom Wert
+*/
+config::has($name);
+```
+
+Wert hinzufügen
+```php
+/*
+    $name = Name vom Wert
+    $value = Der eigentliche Wert
+    $toSave = true/false - Soll in config.json geschrieben werden (config::save()) - Default: false
+*/
+config::add($name, $value, $toSave);
+```
+
+Wert auslesen
+```php
+/*
+    $name = Name vom Wert
+    $default = Ausgabe wenn Wert nicht gefunden - Default: null
+*/
+config::get($name, $default);
+```
+
+Werte speichern (alle mit $toSave = true werden in die `config.json` geschrieben - Rückgabe: true/false)
+```php
+config::save();
+```
