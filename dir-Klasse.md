@@ -25,7 +25,7 @@ dir::tmp() | /tmp/
 dir::cache() | /tmp/cache/
 dir::storage() | /storage/
 
-#### Beispiel
+## Beispiel
 ```php
 include(dir::admin('index.php'));
 ```
