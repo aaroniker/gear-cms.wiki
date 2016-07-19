@@ -1,0 +1,1 @@
+Beschreibungen, Beispiele und Methoden der Klassen von Gear.
