@@ -81,8 +81,11 @@ $form->addPasswordField($name, $value, $attributes);
 $form->addTextareaField($name, $value, $attributes);
 $form->addHiddenField($name, $value, $attributes);
 $form->addCheckboxField($name, $value, $attributes);
+$form->addCheckboxInlineField($name, $value, $attributes);
 $form->addSwitchField($name, $value, $attributes);
+$form->addSwitchInlineField($name, $value, $attributes);
 $form->addRadioField($name, $value, $attributes);
+$form->addRadioInlineField($name, $value, $attributes);
 $form->addSelectField($name, $value, $attributes);
 ```
 
