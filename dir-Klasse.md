@@ -27,7 +27,7 @@ dir::view() | /admin/view/
 dir::controller() | /admin/controller/
 dir::tmp() | /tmp/
 dir::cache() | /tmp/cache/
-dir::storage() | /storage/
+dir::media() | /media/
 
 ## Beispiel
 ```php
@@ -180,10 +180,10 @@ dir::tmp($file);
 dir::cache($file);
 ```
 
-#### Storage (/storage/)
+#### Media (/media/)
 ```php
 /*
     $file = (optional) Dateiname / Pfad - Default: ''
 */
-dir::storage($file);
+dir::media($file);
 ```
