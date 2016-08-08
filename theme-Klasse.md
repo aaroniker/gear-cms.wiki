@@ -2,7 +2,7 @@
 `gear/classes/theme.php`
 
 #### Beschreibung
-Mit der _theme_ Klasse kann man _CSS_ & _JS_ Dateien hinzufügen.
+Mit der _theme_ Klasse kann man _CSS_ & _JS_ (oder _JS_ Code) Dateien hinzufügen.
 
 * [Beispiel](#beispiel)
 * [Methoden](#methoden)
@@ -15,6 +15,16 @@ theme::addCSS('https://cdn.jsdelivr.net/framy/latest/css/framy.min.css');
 
 // JS
 theme::addJS('https://code.jquery.com/jquery-3.0.0.min.js');
+
+// JS Code (nicht jQuery)
+theme::addJSCode('
+    alert("Test");
+', false);
+
+// JS Code (jQuery) - wird in $(document).ready(); ausgegeben
+theme::addJSCode('
+    $("body").css("background", "#000");
+');
 
 // Oder eine lokale Datei
 theme::addCSS('admin/assets/css/style.css', true);
@@ -47,6 +57,15 @@ JS Datei hinzufügen
 theme::addJS($js_file, $local, $type);
 ```
 
+JS Code hinzufügen
+```php
+/*
+    $code = JS Code
+    $jquery = (optional) true/false - Default: true
+*/
+theme::addJsCode($code, $jquery);
+```
+
 Alle JS Dateien bekommen (HTML Ausgabe)
 ```php
 /*
@@ -58,4 +77,9 @@ theme::getJS($type);
 Alle CSS Dateien bekommen (HTML Ausgabe)
 ```php
 theme::getCSS();
+```
+
+JS Code ausgeben (HTML Ausgabe - jQuery und nicht jQuery in _script_ - Tag)
+```php
+theme::getJSCode();
 ```
