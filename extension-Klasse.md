@@ -1,3 +1,6 @@
+#### Datei
+`gear/classes/extension.php`
+
 #### Beschreibung
 Mit der _extension_ Klasse kann man an verschiedenen Punkten im System eingreifen und dort Funktionen hinzufügen oder Daten/Variablen manipulieren.
 
