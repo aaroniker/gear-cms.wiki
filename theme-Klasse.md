@@ -9,6 +9,7 @@ Mit der _theme_ Klasse kann man _CSS_ & _JS_ (oder _JS_ Code) Dateien hinzufüge
 
 ## Beispiel
 JS Dateien werden standardmäßig (lässt sich über einen Parameter anpassen) erst vorm schließenden `</body>` Tag geladen, CSS Dateien im `<head>`.
+Lokale Dateien mithilfe der [url](https://github.com/aaroniker/gear/wiki/url-Klasse) Klasse bekommen.
 ```php
 // CSS
 theme::addCSS('https://cdn.jsdelivr.net/framy/latest/css/framy.min.css');
@@ -26,14 +27,14 @@ theme::addJSCode('
     $("body").css("background", "#000");
 ');
 
-// Oder eine lokale Datei
-theme::addCSS('admin/assets/css/style.css', true);
-theme::addJS('admin/assets/js/app.js', true);
+// Oder eine lokale Datei (mit der _url_ Klasse)
+theme::addCSS(url::assets('css/style.css'));
+theme::addJS(url::assets('js/app.js'));
 
 // JS Datei im <head>
-theme::addJS('https://code.jquery.com/jquery-3.0.0.min.js', false, 'head');
+theme::addJS('https://code.jquery.com/jquery-3.0.0.min.js', 'head');
 // Lokale JS Datei im <head>
-theme::addJS('admin/assets/js/app.js', true, 'head');
+theme::addJS(url::assets('js/app.js'), 'head');
 ```
 
 ## Methoden
@@ -42,19 +43,17 @@ CSS Datei hinzufügen
 ```php
 /*
     $css_file = Pfad zur Datei
-    $local = (optional) true/false - Default: false
 */
-theme::addCSS($css_file, $local);
+theme::addCSS($css_file);
 ```
 
 JS Datei hinzufügen
 ```php
 /*
     $js_file = Pfad zur Datei
-    $local = (optional) true/false - Default: false
     $type = (optional) head/footer - Default: 'footer'
 */
-theme::addJS($js_file, $local, $type);
+theme::addJS($js_file, $type);
 ```
 
 JS Code hinzufügen
