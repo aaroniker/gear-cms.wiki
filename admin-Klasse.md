@@ -20,7 +20,7 @@ admin::addSubmenu(lang::get('list'), '', 'user');
 admin::addSubmenu(lang::get('rights'), 'rights', 'user');
 ```
 
-Oder z.B. das aktuelle Untermenü auslesen (die URL mit der [config](https://github.com/aaroniker/gear/wiki/config-Klasse) Klasse bekommen):
+Oder z.B. das aktuelle Untermenü auslesen (die URL mit der [url](https://github.com/aaroniker/gear/wiki/url-Klasse) Klasse bekommen):
 ```php
 $submenu = admin::getSubmenu();
 
@@ -30,7 +30,7 @@ foreach($submenu as $url => $array) {
 
     echo '
         <li'.$class.'>
-            <a href="'.config::get('url').'admin/'.$url.'">'.$array['name'].'</a>
+            <a href="'.url::admin($url).'">'.$array['name'].'</a>
         </li>
     ';
 
