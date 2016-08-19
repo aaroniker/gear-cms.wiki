@@ -144,3 +144,11 @@ Cookie setzen
 */
 type::setCookie($name, $value, $time);
 ```
+
+Cookie löschen
+```php
+/*
+    $name = Name des Cookie
+*/
+type::deleteCookie($name);
+```
