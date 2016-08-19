@@ -42,8 +42,8 @@ Cookies
 ```php
 // Verfällt in 1 Stunde
 type::setCookie('UserID', 1, time() + 3600);
-// Zum Löschen z.B. setzen des Verfallsdatums auf 1 Stunde in die Vergangenheit
-type::setCookie('UserID', 1, time() - 3600);
+// Wieder löschen
+type::deleteCookie('UserID');
 ```
 
 ## Methoden
