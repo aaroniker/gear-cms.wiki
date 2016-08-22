@@ -49,3 +49,11 @@ Info-Nachricht
 */
 message::info($message);
 ```
+
+Warn-Nachricht
+```php
+/*
+    $message = Nachricht, wenn Array dann wird dieses in einer durchnummerierten Liste dargestellt
+*/
+message::warning($message);
+```
