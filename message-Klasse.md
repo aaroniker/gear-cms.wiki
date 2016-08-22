@@ -26,7 +26,7 @@ message::error($error);
 
 ## Methoden
 
-Erfolg-Nachricht (HTML Ausgabe)
+Erfolg-Nachricht
 ```php
 /*
     $message = Nachricht, wenn Array dann wird dieses in einer durchnummerierten Liste dargestellt
@@ -34,7 +34,7 @@ Erfolg-Nachricht (HTML Ausgabe)
 message::success($message);
 ```
 
-Error-Nachricht (HTML Ausgabe)
+Error-Nachricht
 ```php
 /*
     $message = Nachricht, wenn Array dann wird dieses in einer durchnummerierten Liste dargestellt
@@ -42,7 +42,7 @@ Error-Nachricht (HTML Ausgabe)
 message::error($message);
 ```
 
-Info-Nachricht (HTML Ausgabe)
+Info-Nachricht
 ```php
 /*
     $message = Nachricht, wenn Array dann wird dieses in einer durchnummerierten Liste dargestellt
