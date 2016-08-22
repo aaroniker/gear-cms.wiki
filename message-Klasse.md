@@ -3,6 +3,7 @@
 
 #### Beschreibung
 Mit der _message_ Klasse lassen sich Nachrichten (Erfolg, Error, Info) anzeigen.
+Wenn eine Nachricht hinzugefügt wird, wird diese ein einer _$_SESSION_ Variable gespeichert und mit Ajax nachgeladen (Falls mehrere Nachrichten in der Session stehen, wieder diese nach und nach abgearbeitet).
 
 * [Beispiel](#beispiel)
 * [Methoden](#methoden)
@@ -11,7 +12,7 @@ Mit der _message_ Klasse lassen sich Nachrichten (Erfolg, Error, Info) anzeigen.
 
 Erfolg-Nachricht (Übersetzung mit der [lang](https://github.com/aaroniker/gear/wiki/lang-Klasse) Klasse)
 ```php
-echo message::success(lang::get('user_added'));
+message::success(lang::get('user_added'));
 ```
 
 Mehrere Error-Nachrichten (werden in einer durchnummerierten Liste dargestellt)
@@ -20,7 +21,7 @@ $error = [
     "Falsche E-Mail Adresse",
     "Bitte Textfeld ausfüllen"
 ];
-echo message::error($error);
+message::error($error);
 ```
 
 ## Methoden
