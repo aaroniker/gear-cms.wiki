@@ -7,6 +7,7 @@ gear/classes/form/textarea.php
 gear/classes/form/select.php
 gear/classes/form/checkbox.php
 gear/classes/form/radio.php
+gear/classes/form/raw.php
 ```
 
 #### Beschreibung
@@ -77,6 +78,7 @@ $form->addTextField($name, $value, $attributes);
 
 // Weitere Feld-Typen
 $form->addTextField($name, $value, $attributes);
+$form->addRawField($html);
 $form->addPasswordField($name, $value, $attributes);
 $form->addTextareaField($name, $value, $attributes);
 $form->addHiddenField($name, $value, $attributes);
