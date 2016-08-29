@@ -146,9 +146,9 @@ Validierung prüfen (Rückgabewert: _true/false_)
 $form->validation();
 ```
 
-Fehler ausgeben (HTML Ausgabe)
+Fehler ausgeben
 ```php
-echo $form->getErrors();
+$form->getErrors();
 ```
 
 Formular ausgeben (HTML Ausgabe)
