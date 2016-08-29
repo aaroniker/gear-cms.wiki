@@ -54,11 +54,11 @@ if($form->isSubmit()) {
         $this->model->insert($form->getAll());
 
         // Erfolgsmeldung
-        echo message::success(lang::get('user_added'));
+        message::success(lang::get('user_added'));
 
     } else {
         // Falls Fehler gefunden werden, diese ausgeben (mit der message-Klasse - Meldungen sind automatisch übersetzt - stehen z.B. in der de.json)
-        echo $form->getErrors();
+        $form->getErrors();
     }
 
 }
