@@ -57,3 +57,12 @@ Warn-Nachricht
 */
 message::warning($message);
 ```
+
+Nachricht ausgeben
+```php
+/*
+    $message = Nachricht, wenn Array dann wird dieses in einer durchnummerierten Liste dargestellt
+    $type = Typ (success/error/warning/info)
+*/
+echo message::getMessage($message, $type);
+```
