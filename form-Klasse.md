@@ -153,6 +153,14 @@ Fehler ausgeben
 $form->getErrors();
 ```
 
+Formular-Orientierung setzen
+```php
+/*
+    $bool = (optional) true/false - Default: true
+*/
+$form->setHorizontal($bool);
+```
+
 Formular ausgeben (HTML Ausgabe)
 ```php
 echo $form->show();
