@@ -148,6 +148,14 @@ Validierung prüfen (Rückgabewert: _true/false_)
 $form->validation();
 ```
 
+Tab hinzufügen (legt einen Tab an, alle nachfolgenden Felder werden in diesem Tab angezeigt)
+```php
+/*
+    $name = Name / Überschrift
+*/
+$form->addTab($name);
+```
+
 Fehler ausgeben
 ```php
 $form->getErrors();
