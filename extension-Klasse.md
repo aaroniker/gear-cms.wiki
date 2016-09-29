@@ -11,6 +11,7 @@ Mit der _extension_ Klasse kann man an verschiedenen Punkten im System eingreife
 Name | Beschreibung | Rückgabewert | Wo?
 --- | --- | --- | ---
 model_beforeInsert | Bevor Daten in Datenbank eingefügt werden | Array (Mit Daten die in die DB geschrieben werden) | gear/classes/model.php
+model_beforeInsertMeta | Bevor Meta-Daten in die Datenbank eingefügt werden | Array (Mit Daten die in die DB geschrieben werden) | gear/classes/model.php
 model_beforeSave | Bevor Daten in Datenbank gespeichert werden | Array (Mit Daten die in die DB geschrieben werden) | gear/classes/model.php
 model_beforeDelete | Bevor Daten gelöscht werden | Int / Array (ID(s) die gelöscht werden sollen) | gear/classes/model.php
 
