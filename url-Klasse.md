@@ -28,6 +28,14 @@ theme::addJS(url::assets('js/app.js'));
 
 ## Methoden
 
+URL generieren (Rückgabewert: URL als Text)
+```php
+/*
+    $params = (optional) Unterpunkte als Array - Default: []
+*/
+url::base(params = []);
+```
+
 Admin URL generieren (Rückgabewert: URL als Text)
 ```php
 /*
