@@ -28,6 +28,7 @@ dir::controller() | /admin/controller/
 dir::tmp() | /tmp/
 dir::cache() | /tmp/cache/
 dir::media() | /media/
+dir::install() | /install/
 
 ## Beispiel
 ```php
@@ -186,4 +187,12 @@ dir::cache($file);
     $file = (optional) Dateiname / Pfad - Default: ''
 */
 dir::media($file);
+```
+
+#### Install (/install/)
+```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
+dir::install($file);
 ```
