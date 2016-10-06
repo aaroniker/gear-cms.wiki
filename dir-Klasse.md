@@ -14,6 +14,7 @@ dir::base() | /
 dir::gear() | /gear/
 dir::classes() | /gear/classes/
 dir::plugins() | /gear/plugins/
+dir::blocks() | /gear/blocks/
 dir::vendor() | /gear/vendor/
 dir::functions() | /gear/functions/
 dir::language() | /gear/language/
@@ -67,6 +68,14 @@ Ein einzelnes Plugin als Parameter (/gear/plugins/Plugin-Name/):
     $plugin = (optional) Name vom Plugin - Default: false
 */
 dir::plugins($file, $plugin);
+```
+
+#### Blocks(/gear/blocks/)
+```php
+/*
+    $file = (optional) Dateiname / Pfad - Default: ''
+*/
+dir::blocks($file);
 ```
 
 #### Classes (/gear/classes/)
