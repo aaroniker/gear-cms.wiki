@@ -44,3 +44,11 @@ Assets aufrufen (Rückgabewert: URL als Text)
 */
 url::assets($file);
 ```
+
+Medien aufrufen (Rückgabewert: URL als Text)
+```php
+/*
+    $file = (optional) Datei - Default: ''
+*/
+url::media($file);
+```
