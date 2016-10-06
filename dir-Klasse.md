@@ -70,7 +70,7 @@ Ein einzelnes Plugin als Parameter (/gear/plugins/Plugin-Name/):
 dir::plugins($file, $plugin);
 ```
 
-#### Blocks(/gear/blocks/)
+#### Blocks (/gear/blocks/)
 ```php
 /*
     $file = (optional) Dateiname / Pfad - Default: ''
