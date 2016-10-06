@@ -4,6 +4,7 @@ gear/classes/form.php
 gear/classes/form/field.php
 gear/classes/form/input.php
 gear/classes/form/textarea.php
+gear/classes/form/media.php
 gear/classes/form/select.php
 gear/classes/form/checkbox.php
 gear/classes/form/radio.php
@@ -37,6 +38,11 @@ $field = $form->addPasswordField('password', '');
 $field->fieldName(lang::get('password'));
 // Pflichtfeld
 $field->fieldValidate();
+
+// Medien Feld (optional mit Dateiendung checken - diese mit Komma trennen)
+$field = $form->addMediaField('avatar', '', ['ext' => 'jpg,png']);
+// Namen festlegen
+$field->fieldName(lang::get('avatar'));
 
 // Falls abgeschickt ...
 if($form->isSubmit()) {
@@ -80,6 +86,7 @@ $form->addTextField($name, $value, $attributes);
 $form->addTextField($name, $value, $attributes);
 $form->addRawField($html);
 $form->addPasswordField($name, $value, $attributes);
+$form->addMediaField($name, $value, $attributes);
 $form->addTextareaField($name, $value, $attributes);
 $form->addHiddenField($name, $value, $attributes);
 $form->addCheckboxField($name, $value, $attributes);
