@@ -52,3 +52,11 @@ Medien aufrufen (Rückgabewert: URL als Text)
 */
 url::media($file);
 ```
+
+Seite neu laden
+```php
+/*
+    $admin = (optional) true/false - Default: true
+*/
+url::refresh($admin);
+```
